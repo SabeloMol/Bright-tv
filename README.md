@@ -1,2 +1,0 @@
-# Bright-tv
-Presentation
